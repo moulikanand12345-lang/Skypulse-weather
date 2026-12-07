@@ -1,0 +1,6 @@
+{
+  "name": "SkyPulse Weather",
+  "description": "Real-time weather alerts and accurate five-day hourly forecasts with interactive atmospheric charts, severe weather detection, and global location search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
